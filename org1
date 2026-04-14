@@ -1,0 +1,75 @@
+## 📘 DBMS Quick Notes
+
+### 🔹 What is DBMS?
+- Collection of interrelated data
+- Collection of programs to access data
+- Acts as an interface between user and database
+
+---
+
+### 🔹 DBMS Interfaces
+- User ↔ DBMS ↔ Database
+- Application ↔ DBMS ↔ Database
+
+---
+
+### 🔹 File System Disadvantages
+- Data redundancy & inconsistency
+- Difficulty in accessing data
+- Data isolation
+- No proper security
+- No recovery mechanism
+
+---
+
+### 🔹 Features of DBMS
+- Maintains data accuracy (Integrity)
+- Transaction management (Atomicity)
+- Backup & recovery
+- Security & authorization
+- Concurrency control
+- Performance monitoring & logging
+
+---
+
+### 🔹 Advantages of DBMS
+- Multiple users can access data
+- Reduced data redundancy
+- Data independence
+- Better data sharing
+- Improved security
+
+---
+
+### 🔹 Core DBMS Functions
+- Protect data from system failures
+- Provide authorized access
+- Ensure consistency
+- Manage large data efficiently
+
+---
+
+## 📘 Relational Model Notes
+
+### 🔹 Basic Terms
+- Table = Relation
+- Row = Tuple
+- Column = Attribute
+- Values allowed in attribute = Domain
+
+---
+
+### 🔹 Key Concepts
+- Relationship among values → represented by Row (Tuple)
+- Unknown value → NULL
+
+---
+
+### 🔹 Degree vs Cardinality
+- Degree = Number of attributes (columns)
+- Cardinality = Number of tuples (rows)
+
+Example:
+SalesMan(SId, SName, Location)
+- Degree = 3
+- Cardinality = depends on number of rows
